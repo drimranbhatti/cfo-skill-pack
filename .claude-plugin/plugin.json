@@ -1,0 +1,12 @@
+{
+  "name": "cfo-skill-pack",
+  "version": "1.0.0",
+  "description": "Four Claude skills for the finance function: month-end close, bank reconciliation, variance commentary and board pack.",
+  "author": {
+    "name": "Dr. Muhammad Imran Bhatti, PhD",
+    "url": "https://mibfms.com"
+  },
+  "homepage": "https://github.com/drimranbhatti/cfo-skill-pack",
+  "license": "MIT",
+  "keywords": ["finance", "cfo", "accounting", "month-end-close", "bank-reconciliation", "variance-analysis", "board-pack"]
+}
