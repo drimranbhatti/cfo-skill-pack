@@ -1,0 +1,15 @@
+{
+  "name": "cfo-skill-pack",
+  "owner": {
+    "name": "Dr. Muhammad Imran Bhatti, PhD",
+    "url": "https://mibfms.com"
+  },
+  "plugins": [
+    {
+      "name": "cfo-skill-pack",
+      "source": "./",
+      "description": "Month-end close, bank reconciliation, variance commentary and board pack skills for Claude.",
+      "version": "1.0.0"
+    }
+  ]
+}
