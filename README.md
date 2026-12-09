@@ -5,6 +5,8 @@ Four Claude skills that do the recurring work of a finance function: close the m
 Built by **Dr. Muhammad Imran Bhatti, PhD** (FCMA, FCPA, CIMA UK) — 25 years in finance and accounting, startup CFO, public-sector accounting manager.
 Fractional CFO and AI-for-finance work: [mibfms.com](https://mibfms.com) · [LinkedIn](https://linkedin.com/in/drimranbhatti) · [imranbhatti.com](https://imranbhatti.com)
 
+📚 **My books:** the *50 AI Agents* series for finance professionals at [50aiagents.us](https://50aiagents.us)
+
 ## What's inside
 
 | command | what it does |
@@ -54,6 +56,6 @@ Copy `templates/house-rules.md` to `~/.claude/finance/house-rules.md` and fill i
 
 ## Need it done for you?
 
-Setting this up inside your own close process, or want a fractional CFO to run it? Book a call at [mibfms.com](https://mibfms.com).
+Setting this up inside your own close process, or want a fractional CFO to run it? Book a call at [mibfms.com](https://mibfms.com). Want 50 more ready-made AI agents for finance work? See the books at [50aiagents.us](https://50aiagents.us).
 
 MIT licence.
